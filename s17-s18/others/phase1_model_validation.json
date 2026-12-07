@@ -1,0 +1,137 @@
+{
+  "schema": "IFC4",
+  "storeys": [
+    [
+      "Ground_Floor",
+      0.0
+    ],
+    [
+      "First_Floor",
+      3.0
+    ],
+    [
+      "Third_Floor",
+      6.0
+    ],
+    [
+      "Fourth_Floor",
+      9.0
+    ],
+    [
+      "Fifth_Floor",
+      12.0
+    ],
+    [
+      "Sixth_Floor",
+      15.0
+    ]
+  ],
+  "original_geometric_product_count": 126,
+  "original_geometry_changed": [],
+  "original_products_missing": [],
+  "product_counts": {
+    "IfcBeam": 208,
+    "IfcColumn": 128,
+    "IfcDoor": 52,
+    "IfcRailing": 16,
+    "IfcRoof": 5,
+    "IfcSlab": 30,
+    "IfcStairFlight": 8,
+    "IfcWall": 416,
+    "IfcWindow": 112,
+    "IfcUnitaryEquipment": 4,
+    "IfcElectricDistributionBoard": 4,
+    "IfcDuctSegment": 4,
+    "IfcPipeSegment": 12,
+    "IfcAirTerminal": 16,
+    "IfcLightFixture": 28,
+    "IfcSanitaryTerminal": 12,
+    "IfcTransportElement": 1,
+    "IfcBuilding": 1,
+    "IfcBuildingStorey": 6,
+    "IfcSite": 1,
+    "IfcSpace": 20
+  },
+  "new_floor_counts": {
+    "Third_Floor": {
+      "IfcColumn": 32,
+      "IfcBeam": 52,
+      "IfcDoor": 13,
+      "IfcWall": 75,
+      "IfcAirTerminal": 4,
+      "IfcLightFixture": 7,
+      "IfcRailing": 4,
+      "IfcWindow": 28,
+      "IfcSlab": 7,
+      "IfcSanitaryTerminal": 3,
+      "IfcStairFlight": 2,
+      "IfcDuctSegment": 1,
+      "IfcPipeSegment": 2,
+      "IfcElectricDistributionBoard": 1,
+      "IfcTransportElement": 1
+    },
+    "Fourth_Floor": {
+      "IfcWall": 75,
+      "IfcBeam": 52,
+      "IfcColumn": 32,
+      "IfcDoor": 13,
+      "IfcAirTerminal": 4,
+      "IfcRailing": 4,
+      "IfcWindow": 28,
+      "IfcStairFlight": 2,
+      "IfcSlab": 7,
+      "IfcLightFixture": 7,
+      "IfcSanitaryTerminal": 3,
+      "IfcPipeSegment": 2,
+      "IfcDuctSegment": 1,
+      "IfcElectricDistributionBoard": 1
+    },
+    "Fifth_Floor": {
+      "IfcWall": 69,
+      "IfcDoor": 13,
+      "IfcWindow": 28,
+      "IfcBeam": 52,
+      "IfcPipeSegment": 2,
+      "IfcColumn": 32,
+      "IfcLightFixture": 7,
+      "IfcRailing": 4,
+      "IfcSlab": 7,
+      "IfcElectricDistributionBoard": 1,
+      "IfcAirTerminal": 4,
+      "IfcDuctSegment": 1,
+      "IfcStairFlight": 2,
+      "IfcSanitaryTerminal": 3
+    },
+    "Sixth_Floor": {
+      "IfcWindow": 28,
+      "IfcBeam": 52,
+      "IfcWall": 69,
+      "IfcStairFlight": 2,
+      "IfcRailing": 4,
+      "IfcColumn": 32,
+      "IfcLightFixture": 7,
+      "IfcAirTerminal": 4,
+      "IfcElectricDistributionBoard": 1,
+      "IfcPipeSegment": 2,
+      "IfcSlab": 7,
+      "IfcSanitaryTerminal": 3,
+      "IfcDoor": 13,
+      "IfcDuctSegment": 1
+    }
+  },
+  "ifc_file_bytes": 1404052,
+  "checks": {
+    "six_occupied_storeys": true,
+    "original_geometry_preserved": true,
+    "ifc4": true,
+    "six_level_elevation_sequence": true
+  },
+  "storey_world_elevations_m": {
+    "Ground_Floor": 0.0,
+    "First_Floor": 3.0,
+    "Third_Floor": 6.0,
+    "Fourth_Floor": 9.0,
+    "Fifth_Floor": 12.0,
+    "Sixth_Floor": 15.0
+  }
+}

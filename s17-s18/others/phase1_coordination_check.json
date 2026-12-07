@@ -1,0 +1,17 @@
+{
+  "ifc_schema": "IFC4",
+  "validation_issue_count": 0,
+  "geometry_product_count": 1056,
+  "storeys": {
+    "Ground_Floor": 0.0,
+    "First_Floor": 3.0,
+    "Third_Floor": 6.0,
+    "Fourth_Floor": 9.0,
+    "Fifth_Floor": 12.0,
+    "Sixth_Floor": 15.0
+  },
+  "mep_structural_aabb_overlaps_gt_20mm": 0,
+  "overlap_pairs_by_class": {},
+  "first_overlap_examples": [],
+  "notes": "Clash screen uses axis-aligned bounding boxes and is a conservative screen; overlaps between intended connected elements are possible."
+}
